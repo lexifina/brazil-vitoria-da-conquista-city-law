@@ -1,0 +1,17 @@
+{
+ "name": "Vitória da Conquista (city)",
+ "full": "the Município de Vitória da Conquista, Bahia",
+ "code": "BR-BA-VITORIA-DA-CONQUISTA",
+ "slug": "brazil-vitoria-da-conquista-city",
+ "parent": "br-ba",
+ "official": "Diário Oficial do Município de Vitória da Conquista",
+ "publisher": "Câmara Municipal de Vitória da Conquista",
+ "site": "Câmara Municipal de Vitória da Conquista, SAPL",
+ "site_url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/4538",
+ "holds": "| Folder | Act | Versions |\n| --- | --- | ---: |\n| `lei-organica/` | Lei Orgânica do Município de Vitória da Conquista, de 28 de novembro de 2025 | 1 (as promulgated) |\n\n**The Lei Orgânica.** The Lei Orgânica is the new wording promulgated on 28 November 2025 (Emenda à Lei Orgânica nº 001/2025, \"Dá nova redação à Lei Orgânica\"), as promulgated, from the PDF the Câmara's SAPL holds, dated by the publication date SAPL records (art. 360: in force on its publication). The Lei Orgânica of 2007 it revoked, and any amendment after it, are not in this record.\n\nState law is in [brazil-bahia-law](https://github.com/lexifina/brazil-bahia-law); federal law is in [brazil-law](https://github.com/lexifina/brazil-law).",
+ "dates": "The Lei Orgânica of 28 November 2025 says (art. 360) that it takes effect on its publication; this record dates it by the publication date SAPL records (1 December 2025). Commits are at noon in Vitória da Conquista.",
+ "built": "The PDF is read line by line: the table of contents before the text and the signatures after the closing line (\"Vitória da Conquista – BA, 28 de novembro de 2025.\") are left out, as are page numbers. Lines are joined into paragraphs (a new paragraph at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\"). One file per Art.; headings stand above the first article under them.",
+ "limits": "The record is SAPL's: a version is only as exact as the Câmara's text for it. Ordinary and complementary laws are not in yet. The text is not the official version: only the Diário Oficial do Município is authoritative.",
+ "build": "built: the law of Vitória da Conquista from the Câmara Municipal's SAPL",
+ "terms": "- SAPL (the source): \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\" (CC BY-SA 4.0): source credited above.\n"
+}
