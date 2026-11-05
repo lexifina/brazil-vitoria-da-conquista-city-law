@@ -4,3 +4,7 @@ Private. Municipal tier, SAPL wave via global-law-main-composer. Source: Câmara
 - 2026-11-01T06:14:25Z: repo ready; PUBLISHed: 10-lei-organica.PUBLISH 
 - 2026-11-01T07:25:23Z: done for this wave; claim released.
 - 2026-11-02T23:56:15Z: cache fully published (final big-batch sweep: nothing new); claim released; lane stopped (STOP-wave, STOP-cycle). Restart (one command, from scripts/): rm world-law/.br-cities/STOP-cycle && python -u -X utf8 world-law/br_sapl_cycle.py --loop 300   (fetcher: rm world-law/.br-cities/STOP-wave && python -u -X utf8 world-law/br_sapl_wave.py --laws 50 --laws-max 400 <host>=<folder> ...; host lists in world-law/.br-cities/sapl-wave-fetch2.txt)
+
+- 2026-11-04 q-251 breadth resume: partial; 0 new acts/parts, 14 candidates held after official-source checks; listing types 4/3 revalidated as 3523/68. Published Lei 3227/2026 has a missing two-page normative annex; source images preserved for a future corrects overlay, but this checkout lacks corpus_images.py. Details and independent checks: gpt-workers/jobs/q-251/report.md and evidence-resume-2026-11-04/. Existing signed-off parts unchanged.
+
+- 2026-11-04 q-251 further breadth continuation: official large-page API capped at 100/3523; five further official detail pages/PDFs (4749–4745) fetched and held after full-page PSM 3/6 comparisons; 19 cumulative holds, 0 new parts. Added job-local images-deferred.tsv (8 positions including published Lei 3227 annex). Existing corpus/markers unchanged. Details: gpt-workers/jobs/q-251/report.md and evidence-continuation-2026-11-04/.
