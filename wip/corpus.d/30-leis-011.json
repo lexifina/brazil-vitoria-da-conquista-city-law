@@ -1,0 +1,752 @@
+{
+ "country": {
+  "code": "BR-BA-VITORIA-DA-CONQUISTA",
+  "name": "Vitória da Conquista",
+  "slug": "brazil-vitoria-da-conquista-city",
+  "lang": "pt",
+  "tz": "America/Bahia",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Vitória da Conquista (SAPL)",
+   "email": "sapl@vitoriadaconquista.ba.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Vitória da Conquista, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.vitoriadaconquista.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Vitória da Conquista, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Vitória da Conquista, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.vitoriadaconquista.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "14 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-02724": {
+   "label": "Lei nº 2.724, de 27 de fevereiro de 2023",
+   "title": "Denomina de Rua Anísio Silva Menezes, a atual Rua A, na Vila Ana Maria, Bairro Boa vista nesta cidade e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-02-27",
+   "published": "2023-02-27",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/4003",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-02723": {
+   "label": "Lei nº 2.723, de 27 de fevereiro de 2023",
+   "title": "Denomina de Avenida Maria Silva Sousa dos Santos, a atual rua Via Local K, na Urbis V.",
+   "kind": "law",
+   "enacted": "2023-02-27",
+   "published": "2023-02-27",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/4002",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-02722": {
+   "label": "Lei nº 2.722, de 27 de fevereiro de 2023",
+   "title": "Institui no calendário oficial do Município de Vitória da Conquista a Semana Municipal do Imigrante e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-02-27",
+   "published": "2023-02-27",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/4001",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-02721": {
+   "label": "Lei nº 2.721, de 27 de fevereiro de 2023",
+   "title": "Denomina Rua Gérson Prado a atual Rua do Sitio Alegria, no Bairro Lagoa das Flores.",
+   "kind": "law",
+   "enacted": "2023-02-27",
+   "published": "2023-02-27",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/4000",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02714": {
+   "label": "Lei nº 2.714, de 27 de dezembro de 2022",
+   "title": "Denomina Avenida Professor Paulo Ludovico a atual Rua N , Morada dos Pássaros III - bairro Felícia.",
+   "kind": "law",
+   "enacted": "2022-12-27",
+   "published": "2022-12-27",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3991",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lc-2022-02713": {
+   "label": "Lei Complementar nº 2.713, de 27 de dezembro de 2022",
+   "title": "Altera dispositivos da Lei Complementar Municipal nº 2.645, de 21 de junho de 2022, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-12-27",
+   "published": "2022-12-27",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3990",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02712": {
+   "label": "Lei nº 2.712, de 21 de dezembro de 2022",
+   "title": "Institui o Dia Municipal de Conscientização sobre a Fissura Labiopalatina.",
+   "kind": "law",
+   "enacted": "2022-12-21",
+   "published": "2022-12-22",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3989",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02711": {
+   "label": "Lei nº 2.711, de 21 de dezembro de 2022",
+   "title": "Alterar a Lei nº 2.359 de 25 de Novembro de 2019, que \"Autoriza o Executivo Municipal a instituir o Alvará de funcionamento condicionado para exercício de atividade econômica no Município e estabelece outras providências.",
+   "kind": "law",
+   "enacted": "2022-12-21",
+   "published": "2022-12-22",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3988",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02710": {
+   "label": "Lei nº 2.710, de 5 de dezembro de 2022",
+   "title": "Institui a Campanha Energia Limpa, de incentivo à utilização de energia solar, no âmbito municipal.",
+   "kind": "law",
+   "enacted": "2022-12-05",
+   "published": "2022-12-06",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3984",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02707": {
+   "label": "Lei nº 2.707, de 21 de novembro de 2022",
+   "title": "INSTITUI E INCLUI NO CALENDÁRIO DE EVENTOS DA CIDADE DE VITÓRIA DA CONQUISTA A SEMANA MUNICIPAL DO ANTIGOMOBILISMO DE VITÓRIA DA CONQUISTA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2022-11-21",
+   "published": "2022-11-23",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3981",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02706": {
+   "label": "Lei nº 2.706, de 21 de novembro de 2022",
+   "title": "Institui no calendário oficial municipal, a Semana Municipal da Inovação de Vitória da Conquista e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-11-21",
+   "published": "2022-11-23",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3980",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02704": {
+   "label": "Lei nº 2.704, de 21 de novembro de 2022",
+   "title": "Altera dispositivos da Lei Municipal nº 2.197, de 24 de novembro de 2017, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-11-21",
+   "published": "2022-11-23",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3978",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02703": {
+   "label": "Lei nº 2.703, de 21 de novembro de 2022",
+   "title": "Altera dispositivos da Lei Municipal nº 2.151, de 10 de julho de 2017, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-11-21",
+   "published": "2022-11-23",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3977",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-02698": {
+   "label": "Lei nº 2.698, de 21 de outubro de 2022",
+   "title": "Institui no calendário oficial do Município de Vitória da Conquista a Semana da Caatinga, nesta cidade e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-10-21",
+   "published": "2022-10-21",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3957",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-02724",
+   "short": "Lei 2724/2023",
+   "title": "Lei nº 2.724, de 27 de fevereiro de 2023",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/4003",
+   "first_law": "lei-2023-02724",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-02-27",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2023/4003/a_lei_no_2.724-2023_-_denomina_de_rua_anisio_silva_menezes_a_atual_rua_a_na_vila_ana_matia_bairro_boa_vista_nesta_cidade.pdf",
+     "sha256": "e0aa204c39f459cbe381d8b33f1c80c73878a4541abafd38f7b423cb3a276fcf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.724, DE 27 DE FEVEREIRO DE 2023.\nDenomina de Rua Anísio Silva Menezes a atual Rua A, na Vila Ana Matia, Bairro Boa Vista nesta cidade, e dá outras providências.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso de suas atribuições legais, com arrimo no art. 74, inciso III, da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e fica sancionada a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Rua Anísio Silva Menezes, a atual Rua A, na Vila Ana Matia, Bairro Boa Vista, CEP- 45026-480, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data de sua publicação, revogados as disposições em contrário.\nVitória da Conquista-BA, 27 de fevereiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.724, de 27 de fevereiro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-02723",
+   "short": "Lei 2723/2023",
+   "title": "Lei nº 2.723, de 27 de fevereiro de 2023",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/4002",
+   "first_law": "lei-2023-02723",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-02-27",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2023/4002/a_lei_no_2.723-2023_-_denomina_de_avenida_maria_silva_sousa_dos_santos_a_atual_rua_via_local_k_na_urbis_v.pdf",
+     "sha256": "6d6425eb5739d2ea3740da4ef9ea67449f9b976bfde56c8553b34037ffdf5a43",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.723, DE 27 DE FEVEREIRO DE 2023.\nDenomina de Avenida Maria Silva Sousa dos Santos a atual rua Via Local K, na Urbis V.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso de suas atribuições legais, com arrimo no art. 74, inciso III, da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e fica sancionada a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Avenida Maria Silva Sousa dos Santos a atual rua Via Local K, na Urbis V.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário.\nVitória da Conquista-BA, 27 de fevereiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.723, de 27 de fevereiro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-02722",
+   "short": "Lei 2722/2023",
+   "title": "Lei nº 2.722, de 27 de fevereiro de 2023",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/4001",
+   "first_law": "lei-2023-02722",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-02-27",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2023/4001/a_lei_no_2.722-23_-_institui_no_calendario_oficial_do_municipio_de_vitoria_da_conquista_a_semana_municipal_do_imigrante.pdf",
+     "sha256": "51f1ff1b0571a9ba8b48afbe6ef269121c078f8b1f2419d697d1e74f1454d841",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.722, DE 27 DE FEVEREIRO DE 2023.\nInstitui no calendário oficial do Município de Vitória da Conquista a Semana Municipal do Imigrante, e dá outras providências.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso de suas atribuições legais, com arrimo no art. 74, inciso III, da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e fica sancionada a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui a \"Semana Municipal do Imigrante\", a ser realizada, anualmente, na semana que contemple o dia 09 de Novembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Na Semana Municipal do Imigrante, poderão ser promovidos eventos, atividades junto à comunidade, a fim de comemorar e discutir a importância dos imigrantes no município de Vitória da Conquista.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data da sua publicação.\nVitória da Conquista-BA, 27 de fevereiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.722, de 27 de fevereiro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-02721",
+   "short": "Lei 2721/2023",
+   "title": "Lei nº 2.721, de 27 de fevereiro de 2023",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/4000",
+   "first_law": "lei-2023-02721",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-02-27",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2023/4000/a_lei_no_2.721-2023_-_denomina_rua_gerson_prado_a_atual_rua_do_sitio_alegria_no_bairro_lagoa_das_flores..pdf",
+     "sha256": "a0b976f4fe6ffa827a9b95df7aa20b467889d59aaa8cdce1eaee8d1a04f91180",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.721, DE 27 DE FEVEREIRO DE 2023.\nDenomina Rua Gérson Prado a atual Rua do Sitio Alegria, no Bairro Lagoa das Flores.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso das atribuições que lhe confere o art. 74, inciso III, da Lei Orgânica do Munícipio, faz saber que a Câmara Municipal aprovou e fica sancionada a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterada a denominação da \"Rua do Sitio alegria\", no Bairro Lagoa das Flores.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A referida via pública passará a se chamar Rua Gérson Prado, conforme consta na ementa desta Lei\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário.\nVitória da Conquista, 27 de fevereiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.721, de 27 de fevereiro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02714",
+   "short": "Lei 2714/2022",
+   "title": "Lei nº 2.714, de 27 de dezembro de 2022",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3991",
+   "first_law": "lei-2022-02714",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-27",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2022/3991/a_lei_no_2.714-22-denomina_avenida_professor_paulo_ludovico_a_atual_rua_n__morada_dos_passaros_iii_-_bairro_felicia..pdf",
+     "sha256": "6e2b6667e82cac75c8704cd732f6256b9ea95e5703a8f7545dc67e2a836f0087",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.714, DE 27 DE DEZEMBRO DE 2022.\nDenomina Avenida Professor Paulo Ludovico a atual Rua N, Morada dos Pássaros III - Bairro Felícia, e dá outras providências.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso das atribuições que lhe confere a Lei Orgânica do Município, em seu art. 74, inciso III, faz saber que a Câmara Municipal de Vitória da Conquista aprovou e fica sancionada a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterada a denominação da Rua N, Morada dos Pássaros III - bairro Felícia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A referida via pública passará a se chamar Avenida Professor Paulo Ludovico.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário.\nVitória da Conquista - BA, 27 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.714, de 27 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lc-2022-02713",
+   "short": "LC 2713/2022",
+   "title": "Lei Complementar nº 2.713, de 27 de dezembro de 2022",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3990",
+   "first_law": "lc-2022-02713",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-27",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2022/3990/a_lei_complementar_n_2.713-2022_-_altera_dispositivos_da_lei_complementar_no_2.645.pdf",
+     "sha256": "a9839b226662127991c5830137354f94806ddadcfeeb37e08dd06ce22078f8e1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI COMPLEMENTAR Nº 2.713, DE 27 DE DEZEMBRO DE 2022.\nAltera dispositivos da Lei Complementar Municipal nº 2.645, de 21 de junho de 2022, e dá outras providências.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso das atribuições que lhe confere a Lei Orgânica do Município, em seu art. 74, inciso III, faz saber que a Câmara Municipal de Vitória da Conquista aprovou, e fica sancionada a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Art. 341 da Lei Complementar Municipal nº 2.645, de 21 de junho de 2022, passa a vigorar com a seguinte redação:\n\"Art. 341 Ficam revogadas a Lei nº 1.259, de 22 de dezembro de 2004, a Lei nº 1.306, de 20 de dezembro de 2005, a Lei nº 1.587, de 24 de dezembro de 2008, a Lei Complementar nº 1.958, de 27 de dezembro de 2013, com exceção do seu art. 3º e Tabelas constantes dos seus Anexos I e II, e Lei nº 2.214, de 27 de dezembro de 2017.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Em razão da alteração instituída pelo art. 1º desta Lei, ficam expressamente repristinados o art. 3º e as Tabelas que compõem os Anexos I e II da Lei Complementar nº 1.958, de 27 de dezembro de 2013, mantendo-se revogados os demais dispositivos da referida norma.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei Complementar entrará em vigor na data de sua publicação, ficando revogadas as disposições em sentido contrário.\nVitória da Conquista - BA, 27 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei Complementar nº 2.713, de 27 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02712",
+   "short": "Lei 2712/2022",
+   "title": "Lei nº 2.712, de 21 de dezembro de 2022",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3989",
+   "first_law": "lei-2022-02712",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-22",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2022/3989/a_lei_no_2.712_-_institui_o_dia_municipal_de_conscientizacao_sobre_a_fissura_labiopalatina..pdf",
+     "sha256": "2ca70ca30b9589284397b04abb58c2173ed792f111c83bcbe12f30923467f51f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.712, DE 21 DE DEZEMBRO DE 2022.\nInstitui o Dia Municipal de Conscientização sobre a Fissura Labiopalatina.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso das atribuições que lhe confere a Lei Orgânica do Município, em seu art. 53, § 8º, faz saber que a Câmara Municipal de Vitória da Conquista aprovou e fica promulgada a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Dia Municipal de Conscientização sobre Fissura Labiopalatina, a ser celebrado anualmente no dia 26 de Maio, conforme Lei de No 14.404/ 2022 de 11 de Julho de 2022, que institui o Dia Nacional de Conscientização sobre a Fissura Labiopalatina, sendo celebrado no dia 24 de Junho, porém esta data coincide com o feriado de São João, de muita tradição da Região Nordeste do Brasil, o que dificultaria o desenvolvimento de ações de conscientização da população em referência a citada anomalia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário.\nVitória da Conquista - BA, 21 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.712, de 21 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02711",
+   "short": "Lei 2711/2022",
+   "title": "Lei nº 2.711, de 21 de dezembro de 2022",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3988",
+   "first_law": "lei-2022-02711",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-22",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2022/3988/a_lei_no_2.711_-_altera_o_inciso_iii_do_artigo_2o_da_lei_no_2.359_de_25_de_novembro_de_2019_1.pdf",
+     "sha256": "427a7c1bdb8557f8519bb1e783f9eb455bacd5fe0b8b06d29c6abd3c1b236d61",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.711, DE 21 DE DEZEMBRO DE 2022.\nAltera a Lei nº 2.359, de 25 de novembro de 2019, que autoriza o Executivo Municipal a instituir o Alvará de funcionamento condicionado para exercício de atividade econômica no Município e estabelece outras providências.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso das atribuições que lhe confere a Lei Orgânica do Município, em seu art. 74, inciso III, faz saber que a Câmara Municipal de Vitória da Conquista aprovou, e fica sancionada a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O inciso III, do artigo 2º da Lei nº 2.359, de 25 de novembro de 2019, passa a vigorar com a seguinte redação:\n\"Art. 2º (...)\nIII - o responsável pela empresa que fará uso, conjuntamente com um responsável técnico legalmente habilitado pelo CREA/CAU, atestem que cumprirão a legislação municipal, estadual e federal quanto às condições de higiene, segurança de uso, estabilidade e habilidade da edificação;\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data de sua publicação.\nVitória da Conquista - BA, 21 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.711, de 21 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02710",
+   "short": "Lei 2710/2022",
+   "title": "Lei nº 2.710, de 5 de dezembro de 2022",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3984",
+   "first_law": "lei-2022-02710",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-06",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2022/3984/lei_no_2.710_-_2022_-_institui_a_campanha_energia_limpa_de_incentivo_a_utilizacao_de_energia_solar_no_ambito_municipal_1.pdf",
+     "sha256": "c30bf687f661797db53f1e9a15cb3c3a6162e34ae0a15728b9b3c2d3ce9d9e2f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.710, DE 05 DE DEZEMBRO DE 2022.\nInstitui a Campanha Energia Limpa, de incentivo à utilização de energia solar, no âmbito municipal.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso de suas atribuições legais, com arrimo no artigo 74, inciso III, da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou, e fica sancionada a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Campanha Energia Limpa, a ser promovida pelo Poder Executivo Municipal com a sociedade civil organizada, com o objetivo de incentivar a utilização de energia solar na cidade de Vitória da Conquista.\nParágrafo único. A Campanha informará os benefícios ao meio ambiente com a implantação e utilização da energia solar, bem como a redução no valor da conta de energia elétrica.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Campanha Energia Limpa visará especialmente a:\nI - escolas e faculdades;\nII - hospitais, clínicas médicas, laboratórios e outros estabelecimentos de saúde; e\nIII - estabelecimentos comerciais e indústrias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica criado o Selo Empresa Amiga da Energia Limpa, a ser concedido a empresas que aderirem à Campanha e passarem a utilizar a energia solar.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nVitória da Conquista - BA, 05 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.710, de 5 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02707",
+   "short": "Lei 2707/2022",
+   "title": "Lei nº 2.707, de 21 de novembro de 2022",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3981",
+   "first_law": "lei-2022-02707",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-23",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2022/3981/lei_no_2.707_-_2022_-_semana_municipal_do_antigomobilismo_assinado.pdf",
+     "sha256": "c41bb5fbec99f411a8aa0f01f2ad0a1d1c5889bf45bc909c20e88a4b2a21d801",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.707, DE 21 DE NOVEMBRO DE 2022.\nPREFEITURA MUNICIPAL DE VITÓRIA DA CONQUISTA www.pmvc.ba.gov.br Institui e inclui no Calendário de Eventos da Cidade de Vitória da Conquista, a Semana Municipal do Antigomobilismo de Vitória da Conquista, e dá outras providências.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso de suas atribuições legais, com arrimo no art. 74, inciso III, da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e fica sancionada a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída e incluída no calendário oficial de eventos do Município de Vitória da Conquista a Semana Municipal do Antigomobilismo de Vitória da Conquista, a realizar-se anualmente, na terceira semana do mês de outubro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal do Antigomobilismo tem por objetivo apoiar e desenvolver a cultura antigomobilista no município, além de incentivar o turismo local.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A semana instituída por esta Lei passa a constar do calendário oficial do Município, com a realização de uma Sessão Especial na Câmara de Vereadores, agendada durante o mês de outubro, com data a ser definida conforme o calendário da Câmara Municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Por ocasião da comemoração da Semana Municipal Antigomobilista de Conquista, os setores público e privado promoverão palestras, seminários, entre outras atividades, com vistas a incentivar, valorizar e debater políticas voltadas para o movimento de carros antigos do Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo regulamentará a presente Lei no que couber.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nVitória da Conquista - BA, 21 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.707, de 21 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02706",
+   "short": "Lei 2706/2022",
+   "title": "Lei nº 2.706, de 21 de novembro de 2022",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3980",
+   "first_law": "lei-2022-02706",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-23",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2022/3980/lei_no_2.706_-_2022_-_semana_municipal_da_inovacao_de_vitoria_da_conquista_assinado.pdf",
+     "sha256": "20e6b84942dd82ad6e4eab90cc5d575879a083474d37c2219868f6679ce227e3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.706, DE 21 DE NOVEMBRO DE 2022.\nPREFEITURA MUNICIPAL DE VITÓRIA DA CONQUISTA www.pmvc.ba.gov.br Institui no calendário oficial municipal, a Semana Municipal da Inovação de Vitória da Conquista, e dá outras providências.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso de suas atribuições legais, com arrimo no art. 74, inciso III, da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e fica sancionada a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no calendário oficial de eventos do Município de Vitória da Conquista, a Semana Municipal da Inovação de Vitória da Conquista.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O evento será realizado anualmente, na terceira semana de outubro.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Executivo regulamentará a presente Lei, no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário.\nVitória da Conquista - BA, 21 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.706, de 21 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02704",
+   "short": "Lei 2704/2022",
+   "title": "Lei nº 2.704, de 21 de novembro de 2022",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3978",
+   "first_law": "lei-2022-02704",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-23",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2022/3978/lei_no_2.704_-_2022_-_altera_dispositivos_da_lei_municipal_no_2.197_de_24_de_novembro_de_2017_assinado.pdf",
+     "sha256": "5b687f6e295e102e8a0643465088e0fb2f8ac5db2cf1a7379c8e7ee99d263e2e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.704, DE 21 DE NOVEMBRO DE 2022.\nPREFEITURA MUNICIPAL DE VITÓRIA DA CONQUISTA www.pmvc.ba.gov.br Altera dispositivos da Lei Municipal nº 2.197, de 24 de novembro de 2017, e dá outras providências.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso de suas atribuições legais, com arrimo no artigo 74, inciso III, da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e fica sancionada a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica acrescido o parágrafo único ao art. 2º da Lei Municipal nº 2.197, de 24 de novembro de 2017, com a seguinte redação:\n\"Art. 2º (...)\nParágrafo único. Ficam isentos de quaisquer tributos municipais todas as transações e todos os atos praticados para efetivação da permuta descrita no caput deste artigo.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O inciso II do art. 4º da Lei Municipal nº 2.197, de 24 de novembro de 2017, passa a vigorar com a seguinte redação:\n\"Art. 4º (...) (...)\nII - Obrigatoriedade da construção do estacionamento anexo à Promotoria de Justiça Regional de Vitória da Conquista do MPE - BA no prazo de 10 (dez) anos, a contar da publicação desta Lei, sob pena de reversão do bem ao patrimônio do Município; (N.R.) (...)\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica autorizado o Poder Executivo a realizar qualquer ato necessário para cumprir fielmente o disposto nesta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias atualmente existentes, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em sentido contrário.\nVitória da Conquista - BA, 21 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.704, de 21 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02703",
+   "short": "Lei 2703/2022",
+   "title": "Lei nº 2.703, de 21 de novembro de 2022",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3977",
+   "first_law": "lei-2022-02703",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-23",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2022/3977/lei_no_2.703_-_2022_-_altera_dispositivos_da_lei_municipal_no_2.151_de_10_de_julho_de_2017_assinado.pdf",
+     "sha256": "c3d395de15320e25642d5d7bd9c8a32ab892f55ff6927837b46f99f7ac1f1d0b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.703, DE 21 DE NOVEMBRO DE 2022.\nPREFEITURA MUNICIPAL DE VITÓRIA DA CONQUISTA www.pmvc.ba.gov.br Altera dispositivos da Lei Municipal nº 2.151, de 10 de julho de 2017, e dá outras providências.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso de suas atribuições legais, com arrimo no art. 74, inciso III, da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e fica sancionada a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica acrescido o parágrafo único ao art. 2º da Lei Municipal nº 2.151, de 10 de julho de 2017, com a seguinte redação:\n\"Art. 2º (...)\nParágrafo único. Ficam isentos de quaisquer tributos municipais todas as transações e todos os atos praticados para efetivação da permuta descrita no caput deste artigo.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O inciso II do art. 4º da Lei Municipal nº 2.151, de 10 de julho de 2017, passa a vigorar com a seguinte redação:\n\"Art. 4º (...) (...)\nII - Obrigatoriedade da construção da nova sede do Ministério Público Federal no prazo de 10 (dez) anos, a contar da publicação desta Lei, sob pena de reversão do bem ao patrimônio do Município;\n(N.R.) (...)\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica autorizado o Poder Executivo a realizar qualquer ato necessário para cumprir fielmente o disposto nesta Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias atualmente existentes, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em sentido contrário.\nVitória da Conquista - BA, 21 de novembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.703, de 21 de novembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-02698",
+   "short": "Lei 2698/2022",
+   "title": "Lei nº 2.698, de 21 de outubro de 2022",
+   "url": "https://sapl.vitoriadaconquista.ba.leg.br/norma/3957",
+   "first_law": "lei-2022-02698",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-21",
+     "source_url": "https://sapl.vitoriadaconquista.ba.leg.br/media/sapl/public/normajuridica/2022/3957/lei_2.698_-_2022_-_institui_no_calendario_oficial_do_municipio_de_vitoria_da_conquista_a_semana_da_caatinga.pdf",
+     "sha256": "2e492c9c569d477df0aaa14a2638d2d3c6f82aaa37e423bbbca43afbbc6e76d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.698, DE 21 DE OUTUBRO DE 2022.\nwww.pmvc.ba.gov.br PREFEITURA MUNICIPAL DE VITÓRIA DA CONQUISTA Institui, no calendário oficial do Município de Vitória da Conquista, a Semana da Caatinga, e dá outras providências.\nA PREFEITA MUNICIPAL DE VITÓRIA DA CONQUISTA, Estado da Bahia, no uso das atribuições que lhe confere o artigo 74, inciso III, da Lei Orgânica do Município;\nFaço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a \"Semana da Caatinga\" no Município de Vitória da Conquista, a ser realizada, anualmente, na semana que contemple o dia 28 de abril, data em que se comemora o dia da Caatinga.\nParágrafo único. O objetivo desta semana é promover atividades culturais no Município de Vitória da Conquista, valorizando a cultura local e a Caatinga.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nVitória da Conquista - BA, 21 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.698, de 21 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
