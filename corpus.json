@@ -1,0 +1,21 @@
+{
+ "corpus": "br/bahia/vitoria-da-conquista/acts",
+ "path": "brazil/bahia/vitoria-da-conquista/acts",
+ "acts": 28,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Vitória da Conquista (SAPL)",
+ "name": "Vitória da Conquista",
+ "code": "BR-BA-VITORIA-DA-CONQUISTA",
+ "language": "pt",
+ "coverage": "28 acts, 28 dated versions from 2022-08-29 to 2026-10-02; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2022-08-29",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Vitória da Conquista (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
