@@ -10,7 +10,7 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 
 | Folder | Act | Versions |
 | --- | --- | ---: |
-| `lei-organica/` | Lei Orgânica do Município de Vitória da Conquista, de 28 de novembro de 2025 | 1 (as promulgated) |
+| `constitution/lei-organica/` | Lei Orgânica do Município de Vitória da Conquista, de 28 de novembro de 2025 | 1 (as promulgated) |
 
 **The Lei Orgânica.** The Lei Orgânica is the new wording promulgated on 28 November 2025 (Emenda à Lei Orgânica nº 001/2025, "Dá nova redação à Lei Orgânica"), as promulgated, from the PDF the Câmara's SAPL holds, dated by the publication date SAPL records (art. 360: in force on its publication). The Lei Orgânica of 2007 it revoked, and any amendment after it, are not in this record.
 
